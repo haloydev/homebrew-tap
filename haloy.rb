@@ -1,17 +1,17 @@
 class Haloy < Formula
   desc "CLI for haloy deployments"
   homepage "https://github.com/haloydev/haloy"
-  version "0.1.0-beta.75"
+  version "0.1.0-beta.76"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/haloydev/haloy/releases/download/v0.1.0-beta.75/haloy-darwin-arm64"
-      sha256 "35c8c3377925b4c0b639c40e271309723cd4203de0957b74b350533fd3873b96"
+      url "https://github.com/haloydev/haloy/releases/download/v0.1.0-beta.76/haloy-darwin-arm64"
+      sha256 "1729becbc95fe36ebf12676d99724d8af3b2aa665aea55fa7c0823160e8f2b6c"
     end
     on_intel do
-      url "https://github.com/haloydev/haloy/releases/download/v0.1.0-beta.75/haloy-darwin-amd64"
-      sha256 "1762f214a99b23fc955690350fb2caba09e9195a449c7d3859637cd48c234462"
+      url "https://github.com/haloydev/haloy/releases/download/v0.1.0-beta.76/haloy-darwin-amd64"
+      sha256 "b758c927007d48a8e5e4ac13b1b7d97cfe0ab3ccafd27b9b88c5d90139a824e9"
     end
   end
 
